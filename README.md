@@ -61,7 +61,6 @@
 <div align="center">
 
 <a href="https://github.com/boostcampwm2025/web13-isj-dle">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=boostcampwm2025&repo=web13-isj-dle&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
 </a>
 
 </div>
