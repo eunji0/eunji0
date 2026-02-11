@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Understanding%20Matters&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Web%20Full-Stack%20Developer%20|%20eunji&descAlignY=52&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Understanding%20Matters&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Web%20Frontend%20Developer%20|%20eunji&descAlignY=52&descSize=18" width="100%" />
 
 <!-- Typing Animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Tools+do+not+solve+problems.;Understanding+does.;React+%2B+NestJS+Full-Stack+Developer)](https://git.io/typing-svg)
