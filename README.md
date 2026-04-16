@@ -44,16 +44,6 @@
 </div>
 
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eunji0&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&hide_border=true" width="95%" />
-
-</div>
-
-
 ## 🚀 Projects
 
 ### 🏠 Moyo (모여) - 공간 기반 협업 플랫폼
